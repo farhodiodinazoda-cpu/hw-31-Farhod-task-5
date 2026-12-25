@@ -97,6 +97,13 @@ header span {
   color: rgb(19, 40, 33);
 }
 
+.a2 p:hover {
+  font-size: 20px;
+  padding-bottom: 10px;
+  font-weight: 900;
+  color: rgb(255, 127, 72);
+}
+
 .a2 span {
   padding-bottom: 10px;
   color: rgb(36, 75, 62);
@@ -105,4 +112,139 @@ header span {
 .a2 {
   border-radius: 10px;
   border: 1px solid rgb(242, 208, 166);
+}
+
+.a2:hover {
+  border-radius: 10px;
+  border: 2px solid rgb(255, 127, 72);
+  transform: scale(1.3, 1.2);
+}
+
+.s3 {
+  background-color: rgb(132, 228, 132);
+}
+
+.a3 {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.d3 {
+  text-align: center;
+  border-radius: 10px;
+  width: 100px;
+  background-color: white;
+  color: rgb(36, 75, 62);
+}
+
+.s3 h1 {
+  color: white;
+  text-align: center;
+}
+
+.s4 {
+  margin-bottom: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.d4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 12px;
+  border-bottom: 1px solid #e7e3d7;
+  font-size: 14px;
+  width: 700px;
+}
+
+.d4:hover {
+    background-color: chocolate;
+}
+
+.d4 span {
+  width: 33.33%;
+}
+
+.d5 {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.d5 img {
+  width: 400px;
+}
+
+.flower {
+  width: 39%;
+  height: 255px;
+  border-radius: 13px;
+}
+
+h1 {
+  font-size: 27px;
+  margin-bottom: 14px;
+  color: #203e36;
+}
+
+input,
+textarea {
+  display: block;
+  width: 250%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 2px solid #e5dfcc;
+  border-radius: 9px;
+  background-color: #fffef9;
+  font-size: 13px;
+}
+
+input {
+  height: 42px;
+}
+
+textarea {
+  height: 77px;
+}
+
+button {
+  width: 100px;
+  height: 41px;
+  margin-top: 3px;
+  background-color: #203f36;
+  color: white;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: coral;
+  color: white;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 2.4%;
+  background-color: #203f36;
+}
+
+footer p {
+  color: white;
+  font-weight: 900;
+}
+
+
+.link {
+  display: flex;
+  gap: 15px;
+  color: #e2c99a;
+  font-weight: bold;
+}
+
+.link:hover {
+  color: white;
 }
