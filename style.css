@@ -27,12 +27,46 @@ header span {
 }
 
 .dd:hover {
-    font-weight: bold;
-    margin: 0%;
-    color: white;
-    display: inline-block;
-    text-align: center;
-    width: 100px;
-    border-radius: 10px;
-    background-color: rgb(118, 248, 136);
+  font-weight: bold;
+  margin: 0%;
+  color: white;
+  display: inline-block;
+  text-align: center;
+  width: 100px;
+  border-radius: 10px;
+  background-color: rgb(118, 248, 136);
+}
+
+.d1 {
+  padding: 10px;
+  background-color: coral;
+  color: white;
+  font-size: 50px;
+  text-align: center;
+  border-radius: 100px;
+}
+
+.d1:hover {
+  padding: 10px;
+  background-color: rgb(36, 75, 62);
+  color: white;
+  font-size: 50px;
+  text-align: center;
+  border-radius: 100px;
+}
+.s1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(./image.png);
+  background-size: cover;
+  height: 500px;
+}
+
+.a1 {
+  text-align: center;
+}
+
+.a1 h1 {
+  font-size: 100px;
 }
